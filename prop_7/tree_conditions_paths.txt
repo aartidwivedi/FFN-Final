@@ -1,0 +1,24 @@
+1. feature_1 <= 0.439667, feature_4 <= 0.283928, feature_3 <= -0.167567, feature_3 <= -0.170046
+2. feature_1 <= 0.439667, feature_4 <= 0.283928, feature_3 <= -0.167567, feature_3 > -0.170046, feature_1 <= -0.0090265
+3. feature_1 <= 0.439667, feature_4 <= 0.283928, feature_3 <= -0.167567, feature_3 > -0.170046, feature_1 > -0.0090265, feature_2 <= 0.175901
+4. feature_1 <= 0.439667, feature_4 <= 0.283928, feature_3 <= -0.167567, feature_3 > -0.170046, feature_1 > -0.0090265, feature_2 > 0.175901
+5. feature_1 <= 0.439667, feature_4 <= 0.283928, feature_3 > -0.167567, feature_2 <= -0.49998
+6. feature_1 <= 0.439667, feature_4 <= 0.283928, feature_3 > -0.167567, feature_2 > -0.49998
+7. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 <= 0.286329, feature_2 <= -0.278219
+8. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 <= 0.286329, feature_2 > -0.278219, feature_2 <= -0.256632, feature_2 <= -0.271745
+9. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 <= 0.286329, feature_2 > -0.278219, feature_2 <= -0.256632, feature_2 > -0.271745
+10. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 <= 0.286329, feature_2 > -0.278219, feature_2 > -0.256632
+11. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 > 0.286329, feature_1 <= 0.418081, feature_4 <= 0.288245, feature_1 <= 0.135063
+12. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 > 0.286329, feature_1 <= 0.418081, feature_4 <= 0.288245, feature_1 > 0.135063
+13. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 > 0.286329, feature_1 <= 0.418081, feature_4 > 0.288245, feature_1 <= 0.414965
+14. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 > 0.286329, feature_1 <= 0.418081, feature_4 > 0.288245, feature_1 > 0.414965
+15. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 > 0.286329, feature_1 > 0.418081, feature_3 <= 0.466741, feature_0 <= -0.327652
+16. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 > 0.286329, feature_1 > 0.418081, feature_3 <= 0.466741, feature_0 > -0.327652
+17. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 > 0.286329, feature_1 > 0.418081, feature_3 > 0.466741, feature_2 <= -0.162714
+18. feature_1 <= 0.439667, feature_4 > 0.283928, feature_4 > 0.286329, feature_1 > 0.418081, feature_3 > 0.466741, feature_2 > -0.162714
+19. feature_1 > 0.439667, feature_2 <= 0.001972, feature_2 <= -0.137866
+20. feature_1 > 0.439667, feature_2 <= 0.001972, feature_2 > -0.137866, feature_4 <= -0.210523
+21. feature_1 > 0.439667, feature_2 <= 0.001972, feature_2 > -0.137866, feature_4 > -0.210523, feature_0 <= -0.254077
+22. feature_1 > 0.439667, feature_2 <= 0.001972, feature_2 > -0.137866, feature_4 > -0.210523, feature_0 > -0.254077, feature_2 <= -0.0038065
+23. feature_1 > 0.439667, feature_2 <= 0.001972, feature_2 > -0.137866, feature_4 > -0.210523, feature_0 > -0.254077, feature_2 > -0.0038065
+24. feature_1 > 0.439667, feature_2 > 0.001972

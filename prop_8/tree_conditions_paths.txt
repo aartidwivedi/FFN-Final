@@ -1,0 +1,29 @@
+1. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 <= -0.17331, feature_0 <= -0.176005, feature_4 <= 0.0025665
+2. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 <= -0.17331, feature_0 <= -0.176005, feature_4 > 0.0025665
+3. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 <= -0.17331, feature_0 > -0.176005, feature_0 <= -0.176
+4. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 <= -0.17331, feature_0 > -0.176005, feature_0 > -0.176, feature_4 <= 0.0057385
+5. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 <= -0.17331, feature_0 > -0.176005, feature_0 > -0.176, feature_4 > 0.0057385
+6. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 > -0.17331, feature_4 <= 0.359625, feature_3 <= 0.118377
+7. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 > -0.17331, feature_4 <= 0.359625, feature_3 > 0.118377, feature_2 <= -0.012991
+8. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 > -0.17331, feature_4 <= 0.359625, feature_3 > 0.118377, feature_2 > -0.012991
+9. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 > -0.17331, feature_4 > 0.359625, feature_1 <= -0.499998
+10. feature_0 <= -0.0980055, feature_1 <= -0.490176, feature_0 > -0.17331, feature_4 > 0.359625, feature_1 > -0.499998
+11. feature_0 <= -0.0980055, feature_1 > -0.490176, feature_1 <= -0.48134, feature_0 <= -0.160622, feature_2 <= -0.0159045
+12. feature_0 <= -0.0980055, feature_1 > -0.490176, feature_1 <= -0.48134, feature_0 <= -0.160622, feature_2 > -0.0159045
+13. feature_0 <= -0.0980055, feature_1 > -0.490176, feature_1 <= -0.48134, feature_0 > -0.160622, feature_4 <= 0.292314, feature_3 <= 0.234722
+14. feature_0 <= -0.0980055, feature_1 > -0.490176, feature_1 <= -0.48134, feature_0 > -0.160622, feature_4 <= 0.292314, feature_3 > 0.234722
+15. feature_0 <= -0.0980055, feature_1 > -0.490176, feature_1 <= -0.48134, feature_0 > -0.160622, feature_4 > 0.292314
+16. feature_0 <= -0.0980055, feature_1 > -0.490176, feature_1 > -0.48134, feature_0 <= -0.328405
+17. feature_0 <= -0.0980055, feature_1 > -0.490176, feature_1 > -0.48134, feature_0 > -0.328405
+18. feature_0 > -0.0980055, feature_0 <= -0.0276495, feature_1 <= -0.47959, feature_0 <= -0.027664, feature_1 <= -0.479593, feature_2 <= -0.002618
+19. feature_0 > -0.0980055, feature_0 <= -0.0276495, feature_1 <= -0.47959, feature_0 <= -0.027664, feature_1 <= -0.479593, feature_2 > -0.002618
+20. feature_0 > -0.0980055, feature_0 <= -0.0276495, feature_1 <= -0.47959, feature_0 <= -0.027664, feature_1 > -0.479593
+21. feature_0 > -0.0980055, feature_0 <= -0.0276495, feature_1 <= -0.47959, feature_0 > -0.027664
+22. feature_0 > -0.0980055, feature_0 <= -0.0276495, feature_1 > -0.47959
+23. feature_0 > -0.0980055, feature_0 > -0.0276495, feature_1 <= -0.498193, feature_1 <= -0.498194
+24. feature_0 > -0.0980055, feature_0 > -0.0276495, feature_1 <= -0.498193, feature_1 > -0.498194, feature_0 <= 0.37143, feature_0 <= 0.157094
+25. feature_0 > -0.0980055, feature_0 > -0.0276495, feature_1 <= -0.498193, feature_1 > -0.498194, feature_0 <= 0.37143, feature_0 > 0.157094
+26. feature_0 > -0.0980055, feature_0 > -0.0276495, feature_1 <= -0.498193, feature_1 > -0.498194, feature_0 > 0.37143, feature_4 <= 0.0975345
+27. feature_0 > -0.0980055, feature_0 > -0.0276495, feature_1 <= -0.498193, feature_1 > -0.498194, feature_0 > 0.37143, feature_4 > 0.0975345
+28. feature_0 > -0.0980055, feature_0 > -0.0276495, feature_1 > -0.498193, feature_0 <= -0.027626
+29. feature_0 > -0.0980055, feature_0 > -0.0276495, feature_1 > -0.498193, feature_0 > -0.027626
